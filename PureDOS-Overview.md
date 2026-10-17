@@ -47,6 +47,7 @@
 - Many games are split into the "unverified" folder as well, until they're eventually verified and moved into the main section.
 - DOSCs can be downloaded from the "dosc" folder.
 - Instead of browsing GitHub and dealing with large XML files, a more convenient option is using the PureDOS DAT Viewer: https://puredos.github.io/dat/. You can search for individual games and see all their data in a friendlier interface than the raw XML data, plus direct download links for their DOSCs. You can copy all search results as a DAT, or copy an individual game using the copy button in the top right of its page, then paste it in a text editor and save it as XML.
+- Note that there is a difference between the general DAT browser (https://puredos.github.io/dat-browser/) and the PureDOS DAT Viewer (https://puredos.github.io/dat/). The former includes DAT files for TGOD, TDC, and Digitoxin, and is mainly used just to reference file lists from these sources. But the latter is only for the PureDOS project, and is better for browsing it since it includes a game's associated comments, links, embedded data, and DOSC downloads.
 
 ## Building a DOSZ using DoDAT
 
