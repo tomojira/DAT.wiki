@@ -38,7 +38,7 @@
 
 - To create an XML format DAT file from a DOSZ, use MakePureDOSDAT: https://github.com/PureDOS/MakePureDOSDAT
 - The program is used from the command line. An example of how it might be used to write to an XML file: `.\MakePureDOSDAT.exe '.\SimCity (1989) (Maxis).dosz' > simcity.xml`
-- MakePureDOSDAT will automatically interpret the DOSZ's filename structure `Game Title (Year of Release) (Developer or Publisher) (Variant Type)` and write them to `<description>`, `<year>`, `<developer>`, and `<variant>` elements.
+- MakePureDOSDAT will automatically interpret the DOSZ's filename structure `Game Title (Year of Release) (Developer or Publisher) (Variant Type)` and write them to `<description>`, `<year>`, `<developer>`, and `<variant>` elements. It will also create a `<parent>` element if the game uses the parent/child DOSZ feature.
 
 ## Browsing the DAT files
 
