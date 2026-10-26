@@ -220,7 +220,7 @@
 ## Direct mouse input
 
 - You may notice a game's cursor moves too slowly or doesn't correspond with your real mouse cursor. The option `input_directmouse: true` can sometimes fix this, causing the game's cursor to mirror your actual cursor.
-- This doesn't work with all games. Games from the mid to late 90s or SVGA games with 640x480 resolution might be less likely to work with it, but this is unclear.
+- This doesn't work with all games, so be sure to test it and see if it causes any change.
 - This DOS.YML option was added later than others, so many games in the DAT may be missing it.
 
 ## Gamepad mapping
