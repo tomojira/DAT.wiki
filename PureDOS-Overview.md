@@ -181,6 +181,13 @@
 - In RetroArch, if you go to DOSBox Pure core settings -> Performance -> Show Performance Statistics -> Detailed information, a pop-up will show the startup resolution for a game, and an overlay at the top will show the current resolution. The 640x400 view can be very brief, so this can help confirm whether to use `(WAITMODECHANGE)`.
 - Refer to this for more details: https://github.com/PureDOS/Specs/blob/main/DOS.YML.md#run-input-sequence
 
+## AdLib and Sound Blaster
+
+- AdLib and Sound Blaster were standard sound cards for IBM PC-compatibles that are automatically supported in DOSBox. These are the default options that should be chosen when configuring a game's sound.
+- AdLib -> Sound Blaster -> Sound Blaster Pro -> Sound Blaster 16 is the order of release from the late 80s into the 90s. Choose the most recent option when it's available.
+- The default settings chosen for Sound Blaster are Port 220, IRQ 7, DMA 1, High DMA 5 - matching the defaults in DOSBox Pure. Games may detect this automatically, but sometimes they might try to set something else. The High DMA setting only appears for Sound Blaster 16.
+- Older pre-AdLib games may use PC speaker sound as the default, or sometimes three-voice Tandy/PCjr sound if they support it.
+
 ## MT-32 support
 
 - The Roland MT-32 was a MIDI synthesizer module: https://en.wikipedia.org/wiki/Roland_MT-32. Many DOS games support it and benefit from greatly improved music over the standard AdLib/Sound Blaster music.
