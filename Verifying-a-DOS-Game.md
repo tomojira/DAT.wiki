@@ -108,7 +108,7 @@
 
 ## Opening a pull request
 
-- You must have a GitHub account and some familiarity with how to use it.
+- You must have a GitHub account and some familiarity with how to use it. It's recommended that you enable "Keep my email addresses private" here: https://github.com/settings/emails - otherwise your personal email address may be exposed when using certain Git tools.
 - Create a fork of the PureDOS DAT repository: https://github.com/PureDOS/DAT
 - Create a new branch for the game you're verifying.
 - Apply your changes (if any) to the game's XML data and DOSC, then commit the changes.
