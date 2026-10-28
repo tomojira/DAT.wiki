@@ -102,9 +102,9 @@
 
 - Games that were added early may be using `(WAIT:X)` instead of `(WAITMODECHANGE)` (though some use it intentionally if the latter doesn't work), since that feature was added later. Early games may also be missing `cpu_year` or `cpu_max_year`, since always including it wasn't a standard yet, or they might be missing MT-32 or General MIDI options.
 - `input_directmouse: true` is a more recent feature, so many games may be missing it. But remember it needs to be tested - it doesn't work with every game.
-- Added embedded data to config files or variable BAT files in the DOSZ is another relatively common change.
+- Adding embedded data to config files or variable BAT files in the DOSZ is another relatively common change.
 - If DoDAT can or cannot build the game directly from the disc image, that can often be added to the game's comment.
-- Parts of the checklist that are niche or rarely need changes: applying official patches, moving files to the root of the DOSZ (usually there's a reason if they're in a folder - check the game's original PR for explanations), moving to Freeware or other DATs, adding a YML file to the folder in the repo, removing Windows files, dealing with swap files or file bloat in the `.pure.zip`, copyright or problematic data in the DOSC, best quality graphics options (usually just for later 3D games), Tandy/PCjr/CGA composite settings (limited to older games), options for separate episodes/executables and `run_utility`, the `.savename` feature.
+- Parts of the checklist that are niche or rarely need changes: applying official patches (usually already done), moving files to the root of the DOSZ (usually there's a reason if they're in a folder - check the game's original PR for explanations), moving to Freeware or other DATs, adding a YML file to the folder in the repo, removing Windows files, dealing with swap files or file bloat in the `.pure.zip`, copyright or problematic data in the DOSC, best quality graphics options (usually just for later 3D games), Tandy/PCjr/CGA composite settings (limited to older games), options for separate episodes/executables and `run_utility`, the `.savename` feature.
 
 ## Opening a pull request
 
