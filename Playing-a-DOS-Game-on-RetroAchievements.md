@@ -22,23 +22,23 @@
 
 ![PureDOS DAT Viewer](https://i.imgur.com/LQWnMRm.png)
 
-- The description often tells you what floppy disk or CD-ROM was used to install the game, referencing sources of metadata such as Redump, The Good Old Days (TGOD), or Total DOS Collection (TDC). You can use this to make sure your own media matches beforehand. Sometimes other versions will match as well, but unfortunately it isn't always possible to make every version out there compatible.
+- The description often tells you whether a floppy disk or CD-ROM was used to install the game. Below the description, there are links to sources of metadata such as Redump, The Good Old Days (TGOD), or Total DOS Collection (TDC) which correspond with the floppy disks or CD-ROMs. You can use this to make sure your own media matches beforehand. Sometimes other versions will match as well, but unfortunately it isn't always possible to make every version out there compatible.
 - The description also often tells you if DoDAT can build the game directly from the disc image. DoDAT is capable of looking inside ZIP, IMG, ISO, and CUE/BIN files and extracting matching files automatically. But sometimes it isn't possible, and the game needs to be manually installed in DOSBox. In these cases, the description may have further installation instructions.
-- Links below the description can lead to metadata sources such as Redump, or to required patches or freeware games.
+- In addition to media metadata sources, the links below the description can also lead to required patches or freeware games.
 
 ## Saving a DAT file
 
-- Click the button to the right of the game title at the top of the page to copy the DAT in XML format.
+- To copy an individual game's DAT in XML format, you can click the button to the right of the game title at the top of the page.
 
 ![Copy XML DAT button](https://i.imgur.com/aB3krOJ.png)
 
-- Then paste the data in a text editor and save it as an `.xml` file.
+- If you want, you can then paste the data in a text editor and save it as an `.xml` file. However, DoDAT can also input the DAT directly from your clipboard without saving it first.
 
 ![DAT file in Notepad](https://i.imgur.com/dXvGXgK.png)
 
 ## The complete DAT files
 
-- Instead of saving an individual game's DAT, you can also get the complete DAT files from the PureDOS project page on GitHub: https://github.com/PureDOS/DAT
+- Instead of using an individual game's DAT, you can also get the complete DAT files from the PureDOS project page on GitHub: https://github.com/PureDOS/DAT
 
 ![PureDOS project page](https://i.imgur.com/ZAHI3kd.png)
 
@@ -63,16 +63,18 @@
 
 ## Building a DOSZ
 
-- Get DoDAT from here: https://github.com/schellingb/DoDAT
-- Place your DAT file and game files in its folder. If the game's description said DoDAT can build it directly from the disc image, you only need the IMG, ISO, or CUE/BIN file; if it said it cannot, you need the installed files from the `.pure.zip` file - or both. Then run the program and select the DAT file.
+- Get DoDAT from here: https://codeberg.org/schelling/DoDAT
+- Place your DAT files and game files in its folder. If the game's description said DoDAT can build it directly from the disc image, you only need the IMG, ISO, or CUE/BIN file; if it said it cannot, you need the installed files from the `.pure.zip` file - or both. Then run the program. If you copied the DAT for an individual game, you can load it directly from your clipboard.
 
-![DoDAT](https://i.imgur.com/d9ksLHy.png)
+![DoDAT](https://i.imgur.com/zA0ZqUg.png)
 
-- If you got a complete DAT file instead of just one individual game, you can choose a game from the list. Then click build.
+- If you want to use a complete DAT file instead of just one individual game, you can open it and choose a game from the list. You will see all of its metadata displayed, including comments, links, and file list. Click build when you're ready.
 
-![DoDAT game list](https://i.imgur.com/ioKtv5g.png)
+![DoDAT game list](https://i.imgur.com/TKViPzW.png)
 
-- If all your game files matched, it should create the DOSZ in the same folder.
+- If all your game files matched, it should create the DOSZ in the same folder. If not, you can see errors in the file list. Use the colored filter buttons to highlight the issues. This could mean the game needs to be installed to get some files that don't directly exist on the disc - or your version simply doesn't match with the one that was used.
+
+![DoDAT file list errors](https://i.imgur.com/Q76ycsr.png)
 
 ## Downloading a DOSC
 
